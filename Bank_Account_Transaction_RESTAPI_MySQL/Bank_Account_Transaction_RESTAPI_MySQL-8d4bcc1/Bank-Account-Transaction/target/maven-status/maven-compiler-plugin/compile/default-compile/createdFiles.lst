@@ -1,0 +1,5 @@
+com\springboot\controller\BankAccountController.class
+com\springboot\repository\BankAccountRepository.class
+com\springboot\service\BankAccountService.class
+com\springboot\App.class
+com\springboot\model\BankAccount.class
